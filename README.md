@@ -253,5 +253,3 @@ Inici: 15/03/2027 · Final: 21/03/2027. Un esdeveniment per dia amb lloc i activ
 
 **Quina diferència hi ha entre compartir el full amb «qualsevol que tingui l'enllaç» i amb persones concretes, i quina he triat i per què?**
 Que amb enllaç obert tothom hi accedeix sense identificar-se, mentre que amb persones concretes només hi entren comptes autoritzats.
-
-Amb «qualsevol que tingui l'enllaç», qualsevol persona que obtingui l'URL pot obrir el full sense identificar-se; si l'enllaç es reenvia o es publica, no puc controlar qui el veu. Amb persones concretes, només hi accedeixen els comptes que he afegit i han d'iniciar sessió, de manera que puc saber qui hi té accés i retirar-lo. He triat **persones concretes** (el professorat, amb permís de **veure**) perquè és més segur i segueix el principi del mínim privilegi: només l'accés que cal i només per llegir.
